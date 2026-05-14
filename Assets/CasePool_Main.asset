@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da08c628053f4b17a829ecc0da5c1e7, type: 3}
+  m_Name: CasePool_Main
+  m_EditorClassIdentifier: 
+  identities:
+  - name: Gravedigger
+    hints:
+    - "\u201CYour hands spoke the language of soil.\u201D"
+    - "\u201CYou walked among the stones long after sunset.\u201D"
+    - "\u201CIron teeth carved quiet beds for strangers.\u201D"
+    - "\u201CThe earth knew your footsteps better than the living.\u201D"
+    - "\u201CYour shovel hummed beneath the moon.\u201D"
+  - name: Priest
+    hints:
+    - "\u201CYour voice once climbed the chapel tower.\u201D"
+    - "\u201CThe village listened when you spoke to the sky.\u201D"
+    - "\u201CPrayers followed wherever you walked.\u201D"
+    - "\u201CFaith lived in your shadow.\u201D"
+    - "\u201CMorning began when your voice rose.\u201D"
+  - name: Executioner
+    hints:
+    - "\u201CCrowds gathered when your work began.\u201D"
+    - "\u201CRope and silence followed your shadow.\u201D"
+    - "\u201CJustice stood tall beside you.\u201D"
+    - "\u201CYour hands decided when the trapdoor fell.\u201D"
+    - "\u201CThe gallows remembered your presence.\u201D"
+  - name: Witch
+    hints:
+    - "\u201CRoots whispered secrets beneath your garden.\u201D"
+    - "\u201CYour remedies frightened the village.\u201D"
+    - "\u201CHerbs trusted your hands.\u201D"
+    - "\u201CThe forest knew your name.\u201D"
+    - "\u201CSmoke often rose from your small hut.\u201D"
+  - name: Lantern Keeper
+    hints:
+    - "\u201CA small sun followed you through the fog.\u201D"
+    - "\u201CYou walked the cemetery paths while others slept.\u201D"
+    - "\u201CYour light revealed names carved in stone.\u201D"
+    - "\u201CDarkness stepped aside when you passed.\u201D"
+    - "\u201CThe lantern never left your hand.\u201D"
+  deaths:
+  - name: Drowned
+    hints:
+    - "\u201CWater closed above your final breath.\u201D"
+    - "\u201CThe river refused to return you.\u201D"
+    - "\u201CYour lungs learned the weight of water.\u201D"
+    - "\u201CThe cold mirror of the sky swallowed you.\u201D"
+    - "\u201CThe shore watched silently.\u201D"
+  - name: ' Murdered'
+    hints:
+    - "\u201CSteel spoke faster than trust.\u201D"
+    - "\u201CA blade waited in a familiar shadow.\u201D"
+    - "\u201CYour last breath tasted like iron.\u201D"
+    - "\u201CSomeone you knew ended your story.\u201D"
+    - "\u201CThe knife remembered your ribs.\u201D"
+  - name: Burned
+    hints:
+    - "\u201CFlames answered the village\u2019s fear.\u201D"
+    - "\u201CSmoke carried your final cry.\u201D"
+    - "\u201CFire wrote the last line of your life.\u201D"
+    - "\u201CAsh replaced your shadow.\u201D"
+    - "\u201CThe night glowed with your ending.\u201D"
+  - name: Poisoned
+    hints:
+    - "\u201CBitterness hid inside something sweet.\u201D"
+    - "\u201CDeath arrived without a wound.\u201D"
+    - "\u201CYour breath faded quietly.\u201D"
+    - "\u201CA cup carried your final sleep.\u201D"
+    - "\u201CThe venom was patient.\u201D"
+  - name: ' Lightning Strike'
+    hints:
+    - "\u201CThe sky chose you without warning.\u201D"
+    - "\u201CWhite fire fell from the clouds.\u201D"
+    - "\u201CThunder spoke your final name.\u201D"
+    - "\u201CStormlight split the darkness.\u201D"
+    - "\u201CHeaven\u2019s fire found you.\u201D"
+  rituals:
+  - name: Light Grave Candles
+    hints:
+    - "\u201CThree silent stones wait for borrowed flame.\u201D"
+    - "\u201CThe graves hunger for candlelight.\u201D"
+    - "\u201CSmall fires must warm the forgotten.\u201D"
+    - "\u201CThe sleepers prefer light to darkness.\u201D"
+    - "\u201CFlame will wake the silent.\u201D"
+  - name: Ring Chapel Bell
+    hints:
+    - "\u201CThe tower has not spoken in years.\u201D"
+    - "\u201CSomething above the chapel waits for your touch.\u201D"
+    - "\u201CThe valley misses its morning voice.\u201D"
+    - "\u201CSound must climb the sky once more.\u201D"
+    - "\u201CThe bell sleeps in silence.\u201D"
+  - name: Return Lantern
+    hints:
+    - "\u201CA small sun waits to return home.\u201D"
+    - "\u201CLight belongs among the stones.\u201D"
+    - "\u201CThe lantern remembers its path.\u201D"
+    - "\u201CDarkness stole something that must return.\u201D"
+    - "\u201CThe cemetery misses its wandering star.\u201D"
+  - name: Bury an Object
+    hints:
+    - "\u201CSome things refuse to stay buried.\u201D"
+    - "\u201CThe earth waits for what was taken.\u201D"
+    - "\u201CSoil must swallow the relic again.\u201D"
+    - "\u201CReturn the weight to the ground.\u201D"
+    - "\u201CThe dirt remembers.\u201D"
+  - name: Bury an Object
+    hints:
+    - "\u201CAsh belongs beneath old branches.\u201D"
+    - "\u201CThe wind searches for forgotten dust.\u201D"
+    - "\u201CThe tree remembers where it began.\u201D"
+    - "\u201CGrey powder longs for the roots.\u201D"
+    - "\u201CThe roots wait for the fallen.\u201D"
